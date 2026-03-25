@@ -32,7 +32,7 @@ The dataset used in this project is the **Credit Card Fraud Detection** dataset 
 ## 🛠️ How to Run
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/credit-card-fraud-detection.git
+   git clone https://github.com/Prajakta2011/credit-card-fraud-detection.git
    cd credit-card-fraud-detection
    ```
 2. **Install dependencies:**
